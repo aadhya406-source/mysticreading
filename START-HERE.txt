@@ -1,0 +1,73 @@
+MYSTIC READINGS: WEB DEVELOPMENT FINAL PROJECT
+==============================================
+
+Everything is ready. There are only 3 steps, about 15 minutes in total.
+
+In this folder:
+  website   -> the website (this is what goes on GitHub)
+  write-up  -> the project document that becomes your PDF
+
+Want to see the site first? Open the "website" folder and double-click index.html.
+
+
+STEP 1: PUT THE WEBSITE ONLINE (about 10 minutes)
+-------------------------------------------------
+1. Go to github.com and sign up (or log in). Remember your USERNAME.
+
+2. Click the "+" at the top right, then "New repository".
+     Repository name:  mystic-readings     (type it exactly like this)
+     Select:           Public
+   Click "Create repository".
+
+3. On the next page, click the link "uploading an existing file".
+
+4. Open the "website" folder on your computer, select EVERYTHING inside it
+   (Ctrl + A), and drag it into the GitHub page.
+   You should see: index.html, about.html, readings.html, contact.html,
+   README.md, and the css and js folders.
+   Click the green "Commit changes" button.
+
+5. Go to the "Settings" tab, then "Pages" in the left menu.
+     Branch:  main     Folder:  / (root)     Click "Save".
+
+6. Wait 1 to 2 minutes and refresh that page. Your live link appears at the top:
+     https://YOUR-USERNAME.github.io/mystic-readings/
+   Open it on your laptop AND your phone and click through every page.
+
+
+STEP 2: MAKE THE PDF (about 3 minutes)
+--------------------------------------
+1. Open the "write-up" folder and double-click summary.html
+   (it opens in Chrome or Edge).
+
+2. In the green box at the top, type:
+     - your full name
+     - your GitHub username
+   The links, date and everything else fill in automatically.
+
+3. Click "Save as PDF". In the print window choose
+     Destination: Save as PDF
+   and save. The file is already named 26120003_WD_FinalProject.pdf.
+
+4. Open the PDF and click both links to make sure they work.
+
+
+STEP 3: SUBMIT
+--------------
+Upload 26120003_WD_FinalProject.pdf. That's it.
+(You can submit only once, so do the link check in step 2.4 first.)
+
+
+GOOD TO KNOW
+------------
+- Bookings: when a customer fills in the booking form, WhatsApp opens with
+  all their details already typed out to Aadhya's number (+91 60050 13446).
+  Nothing to set up.
+
+- Want to change a word or price? Open the .html file in Notepad, change it,
+  save, and upload that file to GitHub again (it replaces the old one).
+
+- Colours are at the top of website/css/style.css.
+
+- If the About story isn't quite true to Aadhya, edit the "My story"
+  paragraphs in website/about.html before uploading.
